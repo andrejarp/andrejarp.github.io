@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>André Ramos · Ciência de Dados</title>
+<meta name="description" content="Analista de Dados Sênior com foco em ciência de dados.">
+<style>
+:root{--bg:#fff;--fg:#17202a;--mut:#5b6775;--line:#e3e8ee;--acc:#0b6bcb;--card:#f7f9fb}
+@media (prefers-color-scheme:dark){:root{--bg:#0f141a;--fg:#e8edf2;--mut:#9aa7b4;--line:#263040;--acc:#62aefc;--card:#161d26}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:860px;margin:auto;padding:48px 20px}
+h1{font-size:clamp(2rem,6vw,3rem);line-height:1.15;margin:0 0 8px}
+h2{margin:48px 0 14px;font-size:1.4rem}
+p.sub{color:var(--mut);font-size:1.15rem;margin:0 0 22px}
+a{color:var(--acc)}
+.btn{display:inline-block;border:1px solid var(--line);border-radius:8px;padding:8px 16px;margin:0 8px 8px 0;text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
+.card h3{margin:0 0 6px;font-size:1.05rem}
+.card p{margin:0;color:var(--mut)}
+img{max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
+footer{margin-top:56px;border-top:1px solid var(--line);padding-top:18px;color:var(--mut)}
+</style>
+</head>
+<body>
+<main>
+<h1>André Ramos</h1>
+<p class="sub">Analista de Dados Sênior com foco em ciência de dados. Do dado bruto à decisão: coleta, tratamento, modelagem, machine learning e visualização.</p>
+<nav>
+<a class="btn" href="https://github.com/andrejarp">GitHub</a>
+<!--LINKEDIN-->
+</nav>
+
+<h2>Atuação</h2>
+<div class="grid">
+<div class="card"><h3>Ciência de dados</h3><p>Análise exploratória, clusterização, redução de dimensionalidade e previsão.</p></div>
+<div class="card"><h3>Engenharia de dados</h3><p>Pipelines em Python, modelo estrela e PostgreSQL.</p></div>
+<div class="card"><h3>BI e automação</h3><p>Power BI, Qlik Cloud, Playwright, Selenium e VBA.</p></div>
+</div>
+
+<h2>Projeto: preços de combustíveis no Brasil</h2>
+<p>Pipeline de ponta a ponta com dados públicos da ANP e do IBGE: cerca de 2,76 milhões de registros (jan/2023 a mai/2026), limpeza testada com pytest, modelo estrela no PostgreSQL e 14 notebooks.</p>
+<div class="grid">
+<div class="card"><h3>Etanol</h3><p>Compensou em mais da metade das semanas apenas em MT, SP, PR, MS, GO e MG.</p></div>
+<div class="card"><h3>Concentração</h3><p>39 de 459 municípios têm mercado altamente concentrado pelo índice HHI.</p></div>
+<div class="card"><h3>Clusters</h3><p>KMeans com 3 grupos. A separação é fraca (silhouette 0,22).</p></div>
+<div class="card"><h3>Previsão</h3><p>Em 12 semanas de teste, o gradient boosting teve MAE 4% menor que o modelo ingênuo, mas RMSE pior.</p></div>
+</div>
+<p><img src="https://raw.githubusercontent.com/andrejarp/combustiveis-brasil/main/docs/imagens/powerbi_pagina2_geografia.png" alt="Dashboard: preço médio da gasolina por estado, bandeiras e paridade do etanol"></p>
+<p><a class="btn" href="https://github.com/andrejarp/combustiveis-brasil">Ver código e análises</a></p>
+
+<footer>André Ramos · Brasil</footer>
+</main>
+</body>
+</html>
